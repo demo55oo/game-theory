@@ -1,0 +1,13 @@
+intersection_id,scenario,avg_total_payoff,collision_rate_pct,avg_queue_wait,avg_throughput
+INT_01,1_Greedy_Baseline,-24.0,100.0,49.247,2.0
+INT_01,2_Random_Baseline,-6.466,26.400000000000002,31.073,3.514
+INT_01,3_Static_MSNE,-6.604,28.000000000000004,29.037,3.618
+INT_01,4_Adaptive_Belief_BR,3.212,2.0,9.753,4.94
+INT_02,1_Greedy_Baseline,-20.0,100.0,37.58,2.0
+INT_02,2_Random_Baseline,-4.798,22.400000000000002,18.441,3.534
+INT_02,3_Static_MSNE,-5.312,26.0,18.722,3.536
+INT_02,4_Adaptive_Belief_BR,2.6,2.0,6.692,4.174
+INT_03,1_Greedy_Baseline,-30.0,100.0,46.245,2.0
+INT_03,2_Random_Baseline,-8.808,26.200000000000003,29.595,3.264
+INT_03,3_Static_MSNE,-9.412,28.599999999999998,29.276,3.364
+INT_03,4_Adaptive_Belief_BR,3.832,0.8,6.781,4.856

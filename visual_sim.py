@@ -264,8 +264,12 @@ def run_visual_simulation():
             ns_q = sum(1 for v in vehicles if v.direction in ("N", "S") and v.is_waiting())
             ew_q = sum(1 for v in vehicles if v.direction in ("E", "W") and v.is_waiting())
 
-            ns_action = agent_ns.select_action({"my_queue": ns_q, "opp_queue": ew_q})
-            ew_action = agent_ew.select_action({"my_queue": ew_q, "opp_queue": ns_q})
+            ns_action = agent_ns.select_action(
+                {"my_queue": ns_q, "opp_queue": ew_q, "round": round_num, "emergency_priority": 0}
+            )
+            ew_action = agent_ew.select_action(
+                {"my_queue": ew_q, "opp_queue": ns_q, "round": round_num, "emergency_priority": 0}
+            )
 
             i, j = actions.index(ns_action), actions.index(ew_action)
             p1_pay, p2_pay = float(u1[i, j]), float(u2[i, j])

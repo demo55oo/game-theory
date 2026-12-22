@@ -14,10 +14,10 @@ class TrafficPayoffModel:
         collision_penalty: float = -12.0,
         gridlock_penalty: float = -5.0,
     ):
-        self.green_reward = green_reward
-        self.wait_penalty = wait_penalty
-        self.collision_penalty = collision_penalty
-        self.gridlock_penalty = gridlock_penalty
+        self.green_reward = float(green_reward)
+        self.wait_penalty = float(wait_penalty)
+        self.collision_penalty = float(collision_penalty)
+        self.gridlock_penalty = float(gridlock_penalty)
 
     def get_2x2_matrices(self):
         """
